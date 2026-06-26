@@ -1,0 +1,33 @@
+Insertinorder:
+Enter # strings to insert into ULLMap: 10000
+ULLMap: 0.36 sec
+
+Enter # strings to insert into MyHashMap: 10000
+MyHashMap: 0.01 sec
+
+Enter # strings to insert into Java's HashMap: 10000
+Java's Built-in HashMap: 0.01 sec
+
+
+RandomSpeedTest:
+What would you like L to be?: 10000
+
+Enter # strings to insert into ULLMap: 10000
+ULLMap: 2.84 sec
+
+Enter # strings to insert into your MyHashMap: 10000
+MyHashMap: 0.91 sec
+
+Enter # strings to insert into Java's HashMap: 10000
+Java's Built-in HashMap: 0.88 sec
+
+
+Bucket Test:
+What would you like L to be?: 50
+
+Enter # strings to insert into each map: 10000
+MyHashMap with ArrayList buckets: 0.06 sec
+MyHashMap with LinkedList buckets: 0.03 sec
+MyHashMap with HashSet buckets: 0.03 sec
+MyHashMap with Stack buckets: 0.03 sec
+MyHashMap with ArrayDeque buckets: 0.03 sec
